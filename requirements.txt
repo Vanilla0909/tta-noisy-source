@@ -1,0 +1,12 @@
+# 版本鎖定（NEXT_PHASE_PLAN.md §3.2）
+# Colab 的預裝套件會無預警更新，不鎖版本三個月後重跑數字會對不上。
+torch==2.5.1
+torchvision==0.20.1
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+matplotlib==3.9.2
+pyyaml==6.0.2
+tqdm==4.66.5
+pytest==8.3.3
+thop==0.1.1.post2209072238
