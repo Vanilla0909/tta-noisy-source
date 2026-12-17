@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+title: "Failure Modes of Test-Time Adaptation under Directional Label Noise"
+type: software
+authors:
+  - family-names: Hung
+    given-names: Wei-Hsun
+    affiliation: "National Changhua University of Education"
+repository-code: "https://github.com/Vanilla0909/tta-noisy-source"
+license: MIT
+date-released: 2026-12-17
+keywords:
+  - test-time adaptation
+  - label noise
+  - CIFAR-10-C
+  - robustness
